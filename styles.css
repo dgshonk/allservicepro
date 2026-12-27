@@ -226,6 +226,10 @@ img {
   color: var(--muted);
 }
 
+.services-more {
+  margin: 2rem auto 0;
+}
+
 .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
