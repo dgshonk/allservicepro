@@ -4,28 +4,82 @@ document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.nav');
 
   if (toggle && nav) {
+    const setMenuOpen = (open) => {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+
     toggle.addEventListener('click', () => {
-      nav.classList.toggle('open');
+      setMenuOpen(!nav.classList.contains('open'));
     });
 
-    // Close menu when a link is clicked
     nav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        nav.classList.remove('open');
+        setMenuOpen(false);
       });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && nav.classList.contains('open')) {
+        setMenuOpen(false);
+        toggle.focus();
+      }
     });
   }
 
-  // Smooth scroll for anchor links
+  // Smooth scroll for in-page links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');
-      if (targetId === '#') return;
+      if (!targetId || targetId === '#') return;
       const target = document.querySelector(targetId);
       if (target) {
         e.preventDefault();
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        history.replaceState(null, '', targetId);
       }
     });
+  });
+
+  const lightbox = document.getElementById('lightbox');
+  if (!lightbox) return;
+
+  const lightboxImage = lightbox.querySelector('img');
+  const lightboxCaption = lightbox.querySelector('.lightbox-caption');
+  const closeButton = lightbox.querySelector('.lightbox-close');
+  let lastTrigger = null;
+
+  const closeLightbox = () => {
+    lightbox.hidden = true;
+    document.body.classList.remove('lightbox-open');
+    lightboxImage.removeAttribute('src');
+    if (lastTrigger) lastTrigger.focus();
+  };
+
+  const openLightbox = (link) => {
+    lastTrigger = link;
+    lightboxImage.src = link.getAttribute('href');
+    lightboxImage.alt = link.querySelector('img')?.alt || '';
+    lightboxCaption.textContent = link.dataset.caption || '';
+    lightbox.hidden = false;
+    document.body.classList.add('lightbox-open');
+    closeButton.focus();
+  };
+
+  document.querySelectorAll('.gallery-item').forEach(link => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      openLightbox(link);
+    });
+  });
+
+  closeButton.addEventListener('click', closeLightbox);
+
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
   });
 });
