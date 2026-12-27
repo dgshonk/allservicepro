@@ -25,7 +25,15 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.focus();
       }
     });
+
+    document.addEventListener('click', (event) => {
+      if (!nav.classList.contains('open')) return;
+      if (nav.contains(event.target) || toggle.contains(event.target)) return;
+      setMenuOpen(false);
+    });
   }
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Smooth scroll for in-page links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -35,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.querySelector(targetId);
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
         history.replaceState(null, '', targetId);
       }
     });
@@ -50,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let lastTrigger = null;
 
   const closeLightbox = () => {
+    if (lightbox.hidden) return;
     lightbox.hidden = true;
     document.body.classList.remove('lightbox-open');
     lightboxImage.removeAttribute('src');
