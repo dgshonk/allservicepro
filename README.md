@@ -5,17 +5,18 @@ Simple static site for All Service Pro (landscaping & property maintenance).
 ## Files
 - `index.html` — main page
 - `styles.css` — styles
-- `script.js` — mobile menu + smooth scroll
-- Logo images (upload these):
-  - `logo-black.jpg` — black background logo (recommended for header)
-  - `logo-bright.jpg` — lime green logo
-  - `business-card.jpg` — optional business card image
+- `script.js` — mobile menu, smooth scroll, and photo viewer
+- `img/` — logos, favicon, and work photos
+  - `logo-header.jpg` — cropped header logo
+  - `logo-about.jpg` — cropped about-section logo
+  - `logo-black.jpg` / `logo-bright.jpg` — original logo files
+  - `work/` — before-and-after job photos
 
 ## How to use
-1. Upload the logo images to the root of this repo (same names).
+1. Keep the site files together, including the `img` folder.
 2. Enable GitHub Pages (Settings → Pages → Deploy from branch → main / root).
 3. Site will be live at https://dgshonk.github.io/allservicepro/
-4. Later connect to Cloudflare Pages or custom domain when ready.
+4. Later connect to Cloudflare Pages or a custom domain when ready.
 
 ## Contact
 Tyler Spigle  

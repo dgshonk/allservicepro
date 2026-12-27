@@ -4,36 +4,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>All Service Pro | Landscaping & Property Maintenance</title>
-  <meta name="description" content="All Service Pro provides professional landscaping and property maintenance in Eastern Indiana and Western Ohio. Mowing, mulching, cleanups, trimming, and more. Call Tyler for a free estimate.">
+  <meta name="description" content="All Service Pro provides professional landscaping and property maintenance in Eastern Indiana and Western Ohio. Mulching, cleanups, trimming, river rock and mulch installs, and more. Call Tyler for a free estimate.">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="img/logo-bright.jpg" type="image/jpeg">
+  <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 </head>
 <body>
+  <a class="skip-link" href="#services">Skip to services</a>
   <header class="header">
     <div class="container">
-      <div class="logo-area">
-        <img src="img/logo-black.jpg" alt="All Service Pro logo" class="logo">
+      <a class="logo-area" href="#top" aria-label="All Service Pro home">
+        <img src="img/logo-header.jpg" alt="" class="logo" width="562" height="239">
         <div class="logo-text">
           <h1>All Service Pro</h1>
           <p class="tagline">Landscaping & Property Maintenance</p>
         </div>
-      </div>
-      <nav class="nav">
+      </a>
+      <nav class="nav" id="site-nav">
         <a href="#services">Services</a>
         <a href="#work">Our Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
         <a href="tel:7655801512" class="btn-nav">Call for Estimate</a>
       </nav>
-      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">☰</button>
     </div>
   </header>
 
+  <main id="top">
   <section class="hero">
     <div class="container">
       <div class="hero-content">
         <h2>Here for all your landscaping needs</h2>
-        <p>Professional mowing, cleanups, mulching, trimming, and property maintenance across Eastern Indiana and Western Ohio.</p>
+        <p>Mulching, cleanups, trimming, river rock and mulch installs, and property maintenance across Eastern Indiana and Western Ohio.</p>
         <div class="cta-group">
           <a href="tel:7655801512" class="btn btn-primary">Call / Text 765-580-1512</a>
           <a href="#contact" class="btn btn-secondary">Get a Free Estimate</a>
@@ -47,10 +50,6 @@
       <h2>Our Services</h2>
       <p class="section-intro">Reliable, high-quality work for residential and commercial properties. Call for a free quote — no job is too small.</p>
       <div class="services-grid">
-        <div class="service-card">
-          <h3>Mowing & Edging</h3>
-          <p>Regular lawn maintenance to keep your property looking sharp and healthy.</p>
-        </div>
         <div class="service-card">
           <h3>Mulching</h3>
           <p>Fresh mulch installation for beds, trees, and landscape areas.</p>
@@ -68,12 +67,8 @@
           <p>Thorough leaf and debris cleanup to protect your lawn and hardscapes.</p>
         </div>
         <div class="service-card">
-          <h3>Pressure Washing</h3>
-          <p>Driveways, walkways, patios, and exterior surfaces cleaned and refreshed.</p>
-        </div>
-        <div class="service-card">
-          <h3>Small Landscape Installs</h3>
-          <p>Planting, transplanting, flower bed design, river rock, and basic installs.</p>
+          <h3>River Rock and Mulch Installs</h3>
+          <p>River rock and mulch installs for beds, trees, and landscape areas.</p>
         </div>
         <div class="service-card">
           <h3>Flower Bed Maintenance</h3>
@@ -86,18 +81,68 @@
   <section id="work" class="work">
     <div class="container">
       <h2>Our Work</h2>
-      <p class="section-intro">Before-and-after examples of landscaping, mulching, shrub trimming, leaf cleanup, and property improvements.</p>
+      <p class="section-intro">Before-and-after examples of landscaping, mulching, shrub trimming, leaf cleanup, and property improvements. Select a photo to view it larger.</p>
       <div class="gallery">
-        <a href="img/work/IMG_2499.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_2499.jpg" alt="Gravel bed and shrub installation before and after"></a>
-        <a href="img/work/IMG_2498.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_2498.jpg" alt="Fence line shrubs and gravel before and after"></a>
-        <a href="img/work/IMG_2429.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_2429.jpg" alt="Leaf removal and lawn cleanup before and after"></a>
-        <a href="img/work/IMG_1028.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_1028.jpg" alt="Mulch bed and shrub shaping before and after"></a>
-        <a href="img/work/IMG_2247.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_2247.jpg" alt="Commercial shrub trimming and mulch before and after"></a>
-        <a href="img/work/IMG_0675.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_0675.jpg" alt="Tree trimming and shaping before and after"></a>
-        <a href="img/work/IMG_2246.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_2246.jpg" alt="Business landscaping cleanup and mulch before and after"></a>
-        <a href="img/work/IMG_0726.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_0726.jpg" alt="Flower bed mulch and plant care before and after"></a>
-        <a href="img/work/IMG_1027.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_1027.jpg" alt="Hedge mulching before and after"></a>
-        <a href="img/work/IMG_0727.jpg" class="gallery-item" target="_blank"><img src="img/work/IMG_0727.jpg" alt="Foundation planting mulch and cleanup before and after"></a>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_2499.jpg" class="gallery-item" data-caption="Gravel bed and shrub installation">
+            <img src="img/work/IMG_2499.jpg" alt="Gravel bed and shrub installation before and after" width="1000" height="1000" loading="eager" decoding="async">
+          </a>
+          <figcaption>Gravel bed and shrub installation</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_2498.jpg" class="gallery-item" data-caption="Fence line shrubs and gravel">
+            <img src="img/work/IMG_2498.jpg" alt="Fence line shrubs and gravel before and after" width="1000" height="1000" loading="eager" decoding="async">
+          </a>
+          <figcaption>Fence line shrubs and gravel</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_2429.jpg" class="gallery-item" data-caption="Leaf removal and lawn cleanup">
+            <img src="img/work/IMG_2429.jpg" alt="Leaf removal and lawn cleanup before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Leaf removal and lawn cleanup</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_1028.jpg" class="gallery-item" data-caption="Mulch bed and shrub shaping">
+            <img src="img/work/IMG_1028.jpg" alt="Mulch bed and shrub shaping before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Mulch bed and shrub shaping</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_2247.jpg" class="gallery-item" data-caption="Commercial shrub trimming and mulch">
+            <img src="img/work/IMG_2247.jpg" alt="Commercial shrub trimming and mulch before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Commercial shrub trimming and mulch</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_0675.jpg" class="gallery-item" data-caption="Tree trimming and shaping">
+            <img src="img/work/IMG_0675.jpg" alt="Tree trimming and shaping before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Tree trimming and shaping</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_2246.jpg" class="gallery-item" data-caption="Business landscaping cleanup and mulch">
+            <img src="img/work/IMG_2246.jpg" alt="Business landscaping cleanup and mulch before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Business landscaping cleanup and mulch</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_0726.jpg" class="gallery-item" data-caption="Flower bed mulch and plant care">
+            <img src="img/work/IMG_0726.jpg" alt="Flower bed mulch and plant care before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Flower bed mulch and plant care</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_1027.jpg" class="gallery-item" data-caption="Hedge mulching">
+            <img src="img/work/IMG_1027.jpg" alt="Hedge mulching before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Hedge mulching</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <a href="img/work/IMG_0727.jpg" class="gallery-item" data-caption="Foundation planting, mulch, and cleanup">
+            <img src="img/work/IMG_0727.jpg" alt="Foundation planting mulch and cleanup before and after" width="1000" height="1000" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Foundation planting, mulch, and cleanup</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -108,11 +153,11 @@
         <div>
           <h2>About All Service Pro</h2>
           <p>Tyler Spigle brings over 8 years of hands-on experience in landscaping and property maintenance. Based in the Richmond, IN area, All Service Pro serves Eastern Indiana and Western Ohio with dependable, straightforward service.</p>
-          <p>Whether you need regular mowing, a one-time cleanup, or help with beds and small installs, you’ll get clear communication and quality work.</p>
+          <p>Whether you need a one-time cleanup, fresh mulch, trimming, or river rock and mulch installs, you’ll get clear communication and quality work.</p>
           <p><strong>Service Area:</strong> Eastern Indiana & Western Ohio (Richmond, IN and surrounding communities)</p>
         </div>
         <div class="about-logo">
-          <img src="img/logo-bright.jpg" alt="All Service Pro house and tree logo">
+          <img src="img/logo-about.jpg" alt="All Service Pro house and tree logo" width="753" height="570">
         </div>
       </div>
     </div>
@@ -129,16 +174,20 @@
         </div>
         <div class="contact-item">
           <strong>Email</strong>
-          <a href="mailto:Tyler.allservicepro@gmail.com">Tyler.allservicepro@gmail.com</a>
+          <a href="mailto:Tyler.allservicepro@gmail.com">Tyler.allservicepro@<wbr>gmail.com</a>
         </div>
         <div class="contact-item">
           <strong>Service Area</strong>
           <span>Eastern Indiana • Western Ohio</span>
         </div>
       </div>
-      <a href="tel:7655801512" class="btn btn-primary btn-large">Call Now for a Free Quote</a>
+      <div class="cta-group">
+        <a href="tel:7655801512" class="btn btn-primary btn-large">Call Now for a Free Quote</a>
+        <a href="sms:7655801512" class="btn btn-secondary btn-large">Text Tyler</a>
+      </div>
     </div>
   </section>
+  </main>
 
   <footer class="footer">
     <div class="container">
@@ -146,6 +195,12 @@
       <p>Landscaping & Property Maintenance · Richmond, IN area</p>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Work photo">
+    <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <img alt="">
+    <p class="lightbox-caption"></p>
+  </div>
 
   <script src="script.js"></script>
 </body>
